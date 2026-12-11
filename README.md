@@ -3,7 +3,7 @@
 <p align="center">Senior Software Engineer | Backend & Platform Engineering</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=4000&pause=1000&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer+@+Plytix+%F0%9F%92%BB;14+Years+of+Experience+%F0%9F%9A%80;Crafting+Software+Solutions+%E2%9C%A8;Building+Impactful+Apps+%F0%9F%8C%9F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=4000&pause=1000&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer+@+None+%F0%9F%92%BB;14+Years+of+Experience+%F0%9F%9A%80;Crafting+Software+Solutions+%E2%9C%A8;Building+Impactful+Apps+%F0%9F%8C%9F" alt="Typing SVG" />
 </p>
 
 ---
@@ -12,10 +12,10 @@
 
 I’m a dedicated **Senior Software Engineer** with nearly **14 years of experience** building reliable, high-quality products. I believe a strong, aligned team is the key to shipping software that truly matters — and I give everything to make that happen.
 
-Currently at **Plytix**, I work closely with designers, product managers, and fellow engineers to deliver features that create real value for customers. I thrive in collaborative environments where ownership, craft, and continuous improvement are valued.
+At **Plytix**, I worked closely with designers, product managers, and fellow engineers to deliver features that create real value for customers. I thrive in collaborative environments where ownership, craft, and continuous improvement are valued.
 
 - 📍 Based in **Spain**
-- 💼 Currently **Senior Software Engineer** at **Plytix**
+- 💼 Currently **Senior Software Engineer** at **None**
 - 🏠 Working remotely since **2016**
 - 🌱 Exploring modern cloud-native architectures and AI-assisted development
 - 🏋️ Consistency and discipline enthusiast (Crossfit & Side Projects)
